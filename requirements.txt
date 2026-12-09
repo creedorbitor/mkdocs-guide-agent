@@ -1,0 +1,10 @@
+# Python 3.11+ (tested on Kaggle: Python 3.13, CUDA 13, Tesla T4)
+langgraph>=0.6,<2
+langchain-core>=0.3
+langchain-ollama>=0.3
+langchain-chroma>=0.2
+chromadb>=1.0,<2
+sentence-transformers>=3.0
+streamlit>=1.40
+requests>=2.31
+pillow>=10.0

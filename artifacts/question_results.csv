@@ -1,0 +1,8 @@
+Needs,Question,Expected tools,Tools called,Policy OK,Latency (s)
+Docs only,How do I add a page to the navigation?,search_mkdocs_docs,search_mkdocs_docs,True,14.45
+Time only,What's today's date?,get_time,get_time,True,1.5
+Both tools,Give me the copyright line for my mkdocs.yml with the current year.,"get_time, search_mkdocs_docs","get_time, search_mkdocs_docs",True,5.03
+No tool,"Hi, what can you help me with?",none,none,True,1.61
+Docs only (extra),How do I deploy my site to GitHub Pages?,search_mkdocs_docs,search_mkdocs_docs,True,16.36
+Docs only (extra),Which theme setting enables the colour mode toggle?,search_mkdocs_docs,search_mkdocs_docs,True,5.48
+Image / bonus,Show me what the color mode toggle menu looks like.,search_mkdocs_images,search_mkdocs_images,True,2.71

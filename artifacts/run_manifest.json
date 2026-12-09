@@ -1,0 +1,112 @@
+{
+  "mkdocs_commit": "2862536793b3c67d9d83c33e0dd6d50a791928f8",
+  "chat_model": "qwen2.5:7b-instruct",
+  "embedding_model": "nomic-embed-text",
+  "embedding_dimensions": 768,
+  "vector_db": "Chroma PersistentClient",
+  "distance_metric": "cosine (hnsw:space=cosine)",
+  "top_k": 4,
+  "chunk_stats": {
+    "n_chunks": 98,
+    "n_pages": 7,
+    "avg_chars": 896.3,
+    "min_chars": 143,
+    "max_chars": 1639,
+    "median_chars": 983,
+    "with_code": 69
+  },
+  "n_images": 10,
+  "clip_model": "clip-ViT-B-32",
+  "policy_pass_rate": 1.0,
+  "questions": [
+    {
+      "id": "docs_nav",
+      "needs": "Docs only",
+      "question": "How do I add a page to the navigation?",
+      "expected_tools": [
+        "search_mkdocs_docs"
+      ],
+      "tools_called": [
+        "search_mkdocs_docs"
+      ],
+      "policy_ok": true,
+      "latency_s": 14.45
+    },
+    {
+      "id": "time_today",
+      "needs": "Time only",
+      "question": "What's today's date?",
+      "expected_tools": [
+        "get_time"
+      ],
+      "tools_called": [
+        "get_time"
+      ],
+      "policy_ok": true,
+      "latency_s": 1.5
+    },
+    {
+      "id": "both_copyright",
+      "needs": "Both tools",
+      "question": "Give me the copyright line for my mkdocs.yml with the current year.",
+      "expected_tools": [
+        "get_time",
+        "search_mkdocs_docs"
+      ],
+      "tools_called": [
+        "get_time",
+        "search_mkdocs_docs"
+      ],
+      "policy_ok": true,
+      "latency_s": 5.03
+    },
+    {
+      "id": "no_tool",
+      "needs": "No tool",
+      "question": "Hi, what can you help me with?",
+      "expected_tools": [],
+      "tools_called": [],
+      "policy_ok": true,
+      "latency_s": 1.61
+    },
+    {
+      "id": "docs_deploy",
+      "needs": "Docs only (extra)",
+      "question": "How do I deploy my site to GitHub Pages?",
+      "expected_tools": [
+        "search_mkdocs_docs"
+      ],
+      "tools_called": [
+        "search_mkdocs_docs"
+      ],
+      "policy_ok": true,
+      "latency_s": 16.36
+    },
+    {
+      "id": "docs_theme",
+      "needs": "Docs only (extra)",
+      "question": "Which theme setting enables the colour mode toggle?",
+      "expected_tools": [
+        "search_mkdocs_docs"
+      ],
+      "tools_called": [
+        "search_mkdocs_docs"
+      ],
+      "policy_ok": true,
+      "latency_s": 5.48
+    },
+    {
+      "id": "image_toggle",
+      "needs": "Image / bonus",
+      "question": "Show me what the color mode toggle menu looks like.",
+      "expected_tools": [
+        "search_mkdocs_images"
+      ],
+      "tools_called": [
+        "search_mkdocs_images"
+      ],
+      "policy_ok": true,
+      "latency_s": 2.71
+    }
+  ]
+}

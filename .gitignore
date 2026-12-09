@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local model/runtime state, never committed
+mkdocs/
+chroma/
+ollama-models/
+
+# Kaggle/runtime scratch
+*.log
+__results__.html
+__notebook__.ipynb

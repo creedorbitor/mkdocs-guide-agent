@@ -1,0 +1,71 @@
+{
+  "color mode toggle menu": [
+    {
+      "rank": 1,
+      "filename": "color_mode_toggle_menu.png",
+      "source": "docs/img/color_mode_toggle_menu.png",
+      "caption": "Header menu with the colour/color mode toggle (sun and moon icons)",
+      "score": 0.3024
+    },
+    {
+      "rank": 2,
+      "filename": "mkdocs_theme_dark_mode.png",
+      "source": "docs/img/mkdocs_theme_dark_mode.png",
+      "caption": "The built-in MkDocs theme rendered in dark mode",
+      "score": 0.233
+    },
+    {
+      "rank": 3,
+      "filename": "site-name.png",
+      "source": "docs/img/site-name.png",
+      "caption": "Site name in the header of the default MkDocs theme",
+      "score": 0.2314
+    }
+  ],
+  "search box and results": [
+    {
+      "rank": 1,
+      "filename": "search.png",
+      "source": "docs/img/search.png",
+      "caption": "The search box and search results in the MkDocs default theme",
+      "score": 0.2637
+    },
+    {
+      "rank": 2,
+      "filename": "multipage.png",
+      "source": "docs/img/multipage.png",
+      "caption": "Multi-page documentation site with a navigation sidebar listing pages",
+      "score": 0.2563
+    },
+    {
+      "rank": 3,
+      "filename": "site-name.png",
+      "source": "docs/img/site-name.png",
+      "caption": "Site name in the header of the default MkDocs theme",
+      "score": 0.2506
+    }
+  ],
+  "Windows Python installer PATH": [
+    {
+      "rank": 1,
+      "filename": "win-py-install.png",
+      "source": "docs/img/win-py-install.png",
+      "caption": "Windows Python installer with the 'Add Python to PATH' checkbox highlighted",
+      "score": 0.3247
+    },
+    {
+      "rank": 2,
+      "filename": "search.png",
+      "source": "docs/img/search.png",
+      "caption": "The search box and search results in the MkDocs default theme",
+      "score": 0.2396
+    },
+    {
+      "rank": 3,
+      "filename": "multipage.png",
+      "source": "docs/img/multipage.png",
+      "caption": "Multi-page documentation site with a navigation sidebar listing pages",
+      "score": 0.2379
+    }
+  ]
+}
