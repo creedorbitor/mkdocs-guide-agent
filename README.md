@@ -338,7 +338,7 @@ The notebook installs Ollama, pulls `qwen2.5:7b-instruct` + `nomic-embed-text`, 
 ### Locally
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/creedorbitor/mkdocs-guide-agent.git
 cd mkdocs-guide-agent
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
