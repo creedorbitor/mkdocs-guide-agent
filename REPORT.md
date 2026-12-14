@@ -57,7 +57,7 @@ The short version: the system is a LangGraph agent that uses a local 7B chat mod
 | Final policy result | 7 of 7 questions used the expected tools |
 | Final question latency | 6.7 seconds average, 47.1 seconds total |
 
-The repository contains the source, the executed notebook, the artifacts from the final run, and the README that summarizes the seven required deliverables. This report is the longer explanation behind those files.
+The repository contains the source, the executed notebook, the artifacts from the final run, and the README that summarizes the seven required deliverables. A short defense guide for the chunking method, `agent.py`, and the bonus demonstrations is in `DEFENSE.md`. This report is the longer explanation behind those files.
 
 ---
 

@@ -47,7 +47,7 @@ def _image_widgets(tool_calls):
 
 def add_turn(question: str):
     graph = get_agent()
-    with st.spinner("Thinking… (qwen3 plans, calls tools, then answers)"):
+    with st.spinner("Thinking… (the agent plans, calls tools, then answers)"):
         trace = run_question(graph, question)
     st.session_state.turns.append(trace)
 

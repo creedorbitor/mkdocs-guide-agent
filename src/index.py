@@ -1,10 +1,10 @@
 """Chroma index build + search for the MkDocs user guide.
 
 Chroma is used with **cosine distance** (``hnsw:space=cosine``), which is the
-right metric for text embeddings: only direction encodes meaning, and
-nomic-embed-text vectors are L2-normalised anyway.  Chroma stores cosine
-*distance*; the scores reported below are ``1 - distance`` (i.e. cosine
-similarity, higher is better).
+right metric for text embeddings: only direction encodes meaning.  Chroma
+normalises vectors for the cosine calculation.  It stores cosine *distance*;
+the scores reported below are ``1 - distance`` (i.e. cosine similarity, higher
+is better).
 """
 
 from __future__ import annotations

@@ -3,11 +3,13 @@
 Graph shape (see ``artifacts/graph.png``):
 
     START -> agent -> (tool calls?) -> tools -> agent -> ... -> END
+                  +-> (ungrounded key?) -> correct -> agent
 
-``agent`` asks qwen3:4b-instruct what to do; ``tools`` executes every requested
-tool call and appends ``ToolMessage`` observations.  ``tools_condition`` is the
-only router.  ``handle_tool_errors=True`` turns tool failures into observations
-instead of crashing the run.
+``agent`` calls the configured Ollama chat model with the tools bound.
+``tools`` executes every requested tool call and appends ``ToolMessage``
+observations.  A custom router sends tool calls to ``tools`` and ungrounded
+answers to ``correct``.  ``handle_tool_errors=True`` turns tool failures into
+observations instead of crashing the run.
 """
 
 from __future__ import annotations

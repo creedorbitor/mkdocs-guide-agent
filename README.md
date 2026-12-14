@@ -10,6 +10,8 @@ An **agentic RAG** assistant for [MkDocs](https://github.com/mkdocs/mkdocs), the
 
 Full design report: [REPORT.md](REPORT.md).
 
+Defense guide for the chunking method, `agent.py`, and the bonuses: [DEFENSE.md](DEFENSE.md).
+
 **Everything was built and executed on Kaggle** (Tesla T4, Python 3.13). The fully executed notebook, with every output, is committed at [`notebooks/mkdocs_guide_agent.ipynb`](notebooks/mkdocs_guide_agent.ipynb).
 
 - Kaggle run: <https://www.kaggle.com/code/neediq/mkdocs-guide-agent>
@@ -391,6 +393,7 @@ streamlit run app.py
 │   └── run_manifest.json
 ├── docs/                       # README figures
 ├── REPORT.md                   # full design report
+├── DEFENSE.md                  # chunking, agent.py, and bonus walkthrough
 ├── requirements.txt
 └── README.md
 ```
