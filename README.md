@@ -8,6 +8,8 @@ An **agentic RAG** assistant for [MkDocs](https://github.com/mkdocs/mkdocs), the
 | `get_time(timezone)` | real current date and time |
 | `search_mkdocs_images(query)` | **bonus 1:** CLIP text-to-image search over `docs/img/` |
 
+Full design report: [REPORT.md](REPORT.md).
+
 **Everything was built and executed on Kaggle** (Tesla T4, Python 3.13). The fully executed notebook, with every output, is committed at [`notebooks/mkdocs_guide_agent.ipynb`](notebooks/mkdocs_guide_agent.ipynb).
 
 - Kaggle run: <https://www.kaggle.com/code/neediq/mkdocs-guide-agent>
@@ -348,6 +350,7 @@ ollama serve
 ollama pull qwen2.5:7b-instruct
 ollama pull nomic-embed-text
 
+export CHAT_MODEL=qwen2.5:7b-instruct
 python scripts/build_index.py     # clones mkdocs/mkdocs, builds Chroma + CLIP index
 python scripts/run_eval.py        # runs the seven questions, writes artifacts/
 streamlit run app.py
@@ -387,6 +390,7 @@ streamlit run app.py
 │   ├── question_results.csv
 │   └── run_manifest.json
 ├── docs/                       # README figures
+├── REPORT.md                   # full design report
 ├── requirements.txt
 └── README.md
 ```
